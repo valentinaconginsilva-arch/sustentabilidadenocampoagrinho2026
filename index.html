@@ -10,50 +10,136 @@
 
     <header>
         <h1>🌱 Agrinho 2026</h1>
-        <p>Sustentabilidade no Campo</p>
+        <h2>Sustentabilidade no Campo: Cultivando o Futuro</h2>
     </header>
 
-    <main>
-        <section class="card">
-            <h2>O que é sustentabilidade no campo?</h2>
-            <p>
-                A sustentabilidade no campo consiste em produzir alimentos e matérias-primas
-                sem prejudicar o meio ambiente, garantindo recursos para as futuras gerações.
-            </p>
-        </section>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#agua">Água</a>
+        <a href="#tecnologia">Tecnologia</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
 
-        <section class="card">
-            <h2>🌳 Práticas Sustentáveis</h2>
-            <ul>
-                <li>Preservação das matas ciliares</li>
-                <li>Uso consciente da água</li>
-                <li>Reciclagem de resíduos</li>
-                <li>Plantio direto</li>
-                <li>Energia renovável nas propriedades rurais</li>
-            </ul>
-        </section>
+    <section class="banner">
+        <h2>O Campo Alimenta o Mundo</h2>
+        <p>
+            Produzir alimentos com responsabilidade é garantir qualidade de vida
+            para as gerações atuais e futuras.
+        </p>
+    </section>
 
-        <section class="card">
-            <h2>💧 Importância da Água</h2>
-            <p>
-                A água é essencial para a agricultura. Utilizar sistemas de irrigação eficientes
-                ajuda a evitar desperdícios e protege os recursos hídricos.
-            </p>
-        </section>
+    <section id="sobre" class="card">
+        <h2>🌾 O que é Sustentabilidade no Campo?</h2>
 
-        <section class="card">
-            <h2>🌎 Benefícios</h2>
-            <p id="beneficio">
-                Clique no botão para descobrir um benefício da sustentabilidade.
-            </p>
-            <button onclick="mostrarBeneficio()">Mostrar Benefício</button>
-        </section>
-    </main>
+        <p>
+            A sustentabilidade no campo é o conjunto de práticas que permitem a produção
+            de alimentos sem causar danos ao meio ambiente.
+        </p>
+
+        <p>
+            Ela busca equilibrar desenvolvimento econômico, preservação ambiental e bem-estar social,
+            garantindo que os recursos naturais continuem disponíveis para as futuras gerações.
+        </p>
+
+        <p>
+            Atualmente, os produtores rurais desempenham um papel fundamental na conservação da natureza,
+            utilizando técnicas modernas que reduzem desperdícios, preservam rios, matas e solos.
+        </p>
+    </section>
+
+    <section id="agua" class="card">
+        <h2>💧 A Importância da Água</h2>
+
+        <p>
+            A água é um dos recursos mais importantes para a agricultura.
+        </p>
+
+        <ul>
+            <li>Captação da água da chuva.</li>
+            <li>Proteção das nascentes.</li>
+            <li>Irrigação inteligente.</li>
+            <li>Redução do desperdício.</li>
+            <li>Preservação dos rios.</li>
+        </ul>
+
+        <p>
+            O uso consciente da água contribui para aumentar a produtividade e proteger
+            os recursos hídricos do planeta.
+        </p>
+    </section>
+
+    <section id="tecnologia" class="card">
+        <h2>🚜 Tecnologia e Sustentabilidade</h2>
+
+        <div class="cards">
+            <div class="mini-card">
+                <h3>📡 Sensores</h3>
+                <p>Monitoram o solo e ajudam a economizar recursos.</p>
+            </div>
+
+            <div class="mini-card">
+                <h3>☀ Energia Solar</h3>
+                <p>Produz energia limpa nas propriedades rurais.</p>
+            </div>
+
+            <div class="mini-card">
+                <h3>🛰 Monitoramento</h3>
+                <p>Auxilia no acompanhamento das plantações.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="card">
+        <h2>🌎 Benefícios da Sustentabilidade</h2>
+
+        <button onclick="mostrarBeneficio()">
+            Mostrar Benefício
+        </button>
+
+        <p id="resultado"></p>
+    </section>
+
+    <section id="quiz" class="card">
+        <h2>🎮 Quiz Sustentável</h2>
+
+        <p>
+            Qual das práticas abaixo ajuda a preservar o meio ambiente?
+        </p>
+
+        <button onclick="respostaErrada()">Queimadas</button>
+        <button onclick="respostaCorreta()">Reflorestamento</button>
+        <button onclick="respostaErrada()">Desmatamento</button>
+
+        <p id="quizResultado"></p>
+    </section>
+
+    <section class="card">
+        <h2>💚 Conclusão</h2>
+
+        <p>
+            A sustentabilidade no campo é essencial para garantir a produção de alimentos
+            de forma responsável e consciente.
+        </p>
+
+        <p>
+            Quando agricultores utilizam técnicas sustentáveis, eles ajudam a preservar
+            o solo, a água, os animais e toda a biodiversidade.
+        </p>
+
+        <p>
+            O futuro depende das escolhas feitas hoje. Por isso, cuidar do campo é cuidar
+            da vida, das pessoas e do planeta.
+        </p>
+    </section>
 
     <footer>
-        <p>Projeto Agrinho 2026 - Sustentabilidade no Campo</p>
+        <p>
+            Projeto desenvolvido para o Concurso Agrinho 2026 🌱
+        </p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>

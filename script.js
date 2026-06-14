@@ -1,14 +1,30 @@
+const beneficios = [
+    "💧 Economia de água.",
+    "🌱 Preservação do solo.",
+    "🐝 Proteção da biodiversidade.",
+    "☀ Uso de energia limpa.",
+    "🌳 Conservação das matas.",
+    "🍎 Produção de alimentos mais saudáveis.",
+    "🌎 Redução dos impactos ambientais."
+];
+
 function mostrarBeneficio() {
 
-    const beneficios = [
-        "🌱 Preserva os recursos naturais.",
-        "💧 Reduz o desperdício de água.",
-        "🌳 Protege a biodiversidade.",
-        "🌎 Diminui os impactos ambientais.",
-        "🚜 Promove uma agricultura mais eficiente."
-    ];
+    let sorteio =
+        beneficios[Math.floor(Math.random() * beneficios.length)];
 
-    const sorteio = Math.floor(Math.random() * beneficios.length);
+    document.getElementById("resultado").innerHTML =
+        sorteio;
+}
 
-    document.getElementById("beneficio").innerText = beneficios[sorteio];
+function respostaCorreta() {
+
+    document.getElementById("quizResultado").innerHTML =
+        "✅ Parabéns! O reflorestamento ajuda a preservar o meio ambiente.";
+}
+
+function respostaErrada() {
+
+    document.getElementById("quizResultado").innerHTML =
+        "❌ Tente novamente.";
 }
